@@ -19,9 +19,7 @@ export default function Taskform({ addTask }) {
         <div id='inp'>
             <input type="text" placeholder='Enter your task' onChange={(e)=>setTask(e.target.value)} value={task}/>
             <span><button type='Submit'>Add Task</button></span>
-            <h1>{task} {priority} {category}</h1>
         </div>
-
         <div id='btns'>
             <select onChange={(e)=>setPriority(e.target.value)} value = {priority}>
                 <option value='high'>High</option>
